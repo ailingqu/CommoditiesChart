@@ -1,0 +1,34 @@
+{
+  "name": "commoditieschart",
+  "version": "0.1.0",
+  "description": "CommoditiesChart.net - Commodities Data Research Platform (Energy, Metals, Agriculture, Bonds)",
+  "license": "MIT",
+  "author": "CommoditiesChart Team <lzyuan1006@gmail.com>",
+  "homepage": "https://commoditieschart.net/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/CommoditiesChart-Github-Public.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/CommoditiesChart-Github-Public/issues"
+  },
+  "keywords": [
+    "commodities",
+    "energy",
+    "metals",
+    "agriculture",
+    "bonds",
+    "oil",
+    "gold",
+    "data-visualization",
+    "market-analysis"
+  ],
+  "scripts": {
+    "extract:notes": "node scripts/extract-release-notes.js",
+    "validate:notes": "node scripts/extract-release-notes.js --validate",
+    "release:print": "node scripts/extract-release-notes.js --output release_notes.md && cat release_notes.md"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

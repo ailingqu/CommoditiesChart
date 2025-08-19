@@ -1,0 +1,10 @@
+
+# Don't index SpecStory auto-save files, but allow explicit context inclusion via @ references
+.specstory/**
+
+node_modules
+.DS_Store
+/dist
+/.git
+/.github
+release_notes.md
